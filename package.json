@@ -42,18 +42,18 @@
     "browser:visual": "node tests/browser/rendering-quality.mjs"
   },
   "devDependencies": {
-    "@arethetypeswrong/cli": "^0.18.5",
+    "@arethetypeswrong/cli": "^0.18.6",
     "@types/node": "^24.10.0",
     "@typescript/native": "npm:typescript@^7.0.2",
     "astro": "^7.4.4",
     "esbuild": "^0.28.2",
     "next": "^16.4.3",
-    "playwright": "^1.64.1",
+    "playwright": "^1.66.0",
     "publint": "^0.3.25",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tsup": "^9.0.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   }
 }
